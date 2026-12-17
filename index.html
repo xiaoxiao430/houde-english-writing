@@ -181,6 +181,83 @@ html:not(.port) .pg14 .scenery.small{max-width:420px}
 .port #pop .qrButton{width:300px}
 #pop .tapQR{display:none}.port #pop .tapQR{display:inline}.port #pop .deskQR{display:none}
 
+/* 19 · 直播挑战 */
+.pg19{position:relative}
+.r19tabs{position:absolute;right:88px;top:54px;display:flex;gap:4px;border:2px solid #d7e1f1;border-radius:17px;padding:5px;background:#eaf0fc}
+.r19tabs button{padding:11px 23px;border-radius:12px;font-size:24px;color:#355580}
+.r19tabs .on{background:#155dde;color:white;box-shadow:0 3px 6px #12345c17}
+.r19wrap{display:flex;flex-direction:column;gap:22px}
+.r19grid{display:grid;grid-template-columns:1.43fr 1fr;gap:34px;align-items:stretch}
+.notebook19{border:2px solid #ccdaef;box-shadow:0 6px 0 #193d6b10;border-radius:23px;background:#fff;overflow:hidden}
+.r19caption{background:#e6efff;color:#144fbd;display:flex;align-items:center;justify-content:space-between;padding:18px 28px;letter-spacing:.5px}
+.r19caption b{display:flex;align-items:center;gap:13px;font-size:26px}
+.r19caption span{font-size:24px;font-weight:700;color:#3c5c85}
+.r19row{display:flex;align-items:baseline;gap:21px;margin:0 29px;padding:24px 0;font-size:34px;line-height:1.39;border-bottom:2px solid #e2eaf6}
+.r19row:last-child{border:0;padding-bottom:18px}
+.r19row>b{flex:none;background:#eef3ff;color:#1755cd;border-radius:11px;font-size:24px;width:40px;line-height:40px;text-align:center}
+.r19mark{background:linear-gradient(transparent 62%,#ffdf68 62% 95%,transparent 95%);font-weight:bold}
+.r19fix del{color:#9a3c37;text-decoration:line-through #d43b30 4px}
+.r19fix ins{color:#067550;text-decoration:none;font-weight:bold;display:inline-block}
+.r19fix .r19new{display:block;margin-top:5px}
+.r19right{display:flex;flex-direction:column;justify-content:space-between;gap:15px}
+.r19timer{display:flex;align-items:center;justify-content:center;gap:34px;min-height:146px}
+.ring19{position:relative;width:142px;aspect-ratio:1;display:grid;place-items:center;color:#1255ca;background:#fff;border-radius:50%;font-variant-numeric:tabular-nums}
+.ring19 svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.ring19 circle{fill:none;stroke:#dce6fb;stroke-width:8}
+.ring19 .arc19{stroke:currentColor;stroke-linecap:round;transition:stroke-dashoffset .4s linear}
+.ring19.warning{color:#c04b11}.ring19.complete{color:#067550;background:#e4f7ed}
+.ring19.complete circle{stroke:#a3dfc2}
+.ring19 b{font-size:34px}
+.r19buttons{display:flex;flex-direction:column;align-items:center;gap:6px}
+.main19{height:66px;min-width:231px;font-size:27px}
+.main19:disabled{background:#e6efff;color:#2155a8;box-shadow:none;border:none;font-size:24px;opacity:1}
+.skip19{font-size:22px;padding:8px 12px;color:#486283}
+.r19reset{height:55px;width:55px;background:#edf2fb}
+.r19steps{display:grid;gap:13px}
+.r19task{display:flex;text-align:left;justify-content:flex-start;gap:16px;min-height:77px;padding:12px 17px;background:white;border:2px solid #d1def1;opacity:1}
+.r19task:disabled{opacity:1;cursor:default;transform:none}
+.r19badge{width:44px;height:44px;border-radius:13px;font-size:23px;background:#eaf1ff;color:#1b58c9;display:grid;place-items:center;flex:none}
+.r19task b{font-size:26px;white-space:nowrap}
+.r19task>span:last-child{font-size:23px;color:#445a76}
+.r19task.focus19,.r19task.live19{background:#ebf3ff;border-color:#1c60dc;box-shadow:0 3px 0 #154ba820}
+.r19task.focus19 .r19badge,.r19task.live19 .r19badge{background:#195ee3;color:#fff}
+.r19task.done{background:#e6f8f0;border-color:#72c9aa;color:#00634a}
+.r19task.done .r19badge{background:#ffdf6a;color:#a36500}
+.r19task.done svg,.r19stars svg{fill:#ffce28;stroke:#a06400}
+.r19strip{display:flex;justify-content:flex-start;align-items:center;gap:22px;font-size:26px;font-weight:700;padding:13px 24px 13px 16px;border-radius:15px;background:#fff0b4;border-left:8px solid #ffc22b;min-height:78px;line-height:1.4}
+.r19strip b{color:#fff;background:#133461;font-size:23px;border-radius:10px;padding:8px 18px;flex:none}
+.r19end{text-align:center;display:flex;flex-direction:column;align-items:center;gap:32px}
+.r19stars,.r19words{display:flex;align-items:center;justify-content:center;gap:24px}
+.r19words{gap:70px;font-size:106px;letter-spacing:.01em;line-height:1.26}
+.r19words b{background:linear-gradient(transparent 76%,#ffda3d 76% 94%,transparent 94%)}
+.r19words b:nth-child(2){color:var(--blue)}
+.r19end p{font-size:34px;line-height:1.4}.r19end .line{margin-top:15px}
+@media(prefers-reduced-motion:no-preference){
+ .r19task.done .r19badge svg,.r19fix ins,.r19stars svg{animation:r19arrive .45s cubic-bezier(.25,1.4,.42,1) both}
+ .r19words b{animation:r19arrive .35s ease-out both}.r19words b:nth-child(2){animation-delay:.09s}.r19words b:nth-child(3){animation-delay:.17s}
+ @keyframes r19arrive{from{transform:translateY(5px) scale(.89);opacity:.15}to{transform:none;opacity:1}}
+}
+.port .lesson #slide.pg19{padding:30px 29px 30px}
+.port .pg19 .titlebar h1{font-size:44px}.port .pg19 .area{padding-top:24px}
+.port .r19tabs{position:static;align-self:flex-start;width:100%;padding:5px;gap:6px}
+.port .r19tabs button{flex:1;padding:13px 4px;font-size:26px}
+.port .practice19 .r19tabs{margin-bottom:28px}
+.port .r19grid{grid-template-columns:1fr;gap:17px}
+.port .r19wrap{gap:17px}
+.port .r19caption{padding:13px 19px}
+.port .r19row{margin:0 18px;padding:16px 0;gap:14px;font-size:29px}
+.port .r19row>b{font-size:22px;line-height:36px;width:36px}
+.port .r19right{gap:14px}.port .r19timer{min-height:126px;gap:32px}.port .ring19{width:130px}
+.port .r19task{min-height:74px;padding:12px 16px}.port .r19task b{font-size:27px}.port .r19task>span:last-child{font-size:25px}
+.port .r19strip{gap:15px;font-size:26px;padding:14px 17px 14px 12px;min-height:100px}.port .r19strip b{padding:9px 13px}
+.port .r19words{flex-direction:column;font-size:94px;gap:32px}.port .r19end{padding:65px 0 0;gap:45px}.port .r19end p{font-size:29px}
+
+.r19foods{display:flex;gap:14px;align-items:center}.r19foods button{padding:5px 20px;border-radius:14px;background:white;border:2px solid #ddbc5e;min-height:52px;font-size:25px}
+.r19foods .picked{background:#1556cb;color:white;border-color:#1556cb}
+.r19circle{position:relative;margin:0 5px}.r19circle:after{content:"";position:absolute;inset:1px -9px -2px;border:3px solid #d34b40;border-radius:51% 47% 48% 55%;transform:rotate(-7deg)}
+.port .r19strip:has(.r19foods){flex-wrap:wrap}.port .r19foods button{padding:9px 16px;min-height:62px}
+.port .r19foods+span{display:none}
+
 .qrbox img{left:0;top:0;width:100%;max-width:100%}
 .port #pop .qrButton{width:280px}.port #pop .qrbox img{image-rendering:pixelated}
 a.soft{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink);border-radius:16px}
@@ -214,7 +291,7 @@ const pages=[
 [31,'藏起 useful，还看得懂吗？','先遮住关键词再读。点击“看修改稿”，圈出父亲晚归和做饭两个细节。允许学生写完全不同的理由。','没写 useful，读者能看出学做饭有什么用吗？哪一句让你想起了自己的家人？'],
 [33,'把这一段放回整封邮件','展示完整示例，点选要点定位。试题给出的首尾使用灰色。作者新写的内容按空格计数，整封邮件无需背诵。','如果把第二段去掉，编辑会少知道什么？哪一处是你想借用的表达？'],
 [35,'当一次英文小编辑','请同学先独立找三处错误，再点单词揭晓。让学生口头说出修改原因，最后齐读一遍。','第一遍看动词前面是谁，第二遍看固定搭配。你找到三处了吗？'],
-[38,'给自己 60 秒','计时 60 秒。用三次检查代替长清单。学生可以回到原稿直接改，勾选只代表自己检查过。','先对着题目查漏，再找一个能让人看见的细节，最后检查动词。当前习惯和未来打算可以有不同的时态。'],
+[38,'60 秒作文急救挑战','38:20 点“开始挑战”。倒计时按 20 秒分成三步。归零后依次点“划要点”“补细节”“圈动词”，可按留言点选食物切换例句，39:50 点“亮口诀”。有留言选一句口头点评，无留言用屏幕示例。','妹妹常常饿着肚子去上学。把第三句换成你能为她做的一件事。写在纸上，评论区也可以只发一个食物单词。'],
 [40,'换一道题，你还会写吗？','隐藏原范文，改选蔬菜种植。给 2 分钟独立下笔。允许较弱的学生先选一种蔬菜，再写一个动作。','这次别照搬爸爸和晚饭。你想种什么，想学会哪一步？这会给你带来什么？'],
 [43,'对照自己的种植计划','先请一位同学说自己的版本。点开参考段后只比较任务完成情况，不要求措辞相同。','样文写了浇水。你写的是育苗、施肥还是采摘？你提到的收获和这个动作配得上吗？'],
 [45,'不翻笔记，还记得吗？','复习建议第 1 段。先让同学口述三步及含义，再翻开核对，最后问哪一步最需要练。','下次你拿到一张新试卷，首先要解决的问题是什么？'],
@@ -344,7 +421,7 @@ function build(p){
  case 18:{
  let a=['My','dad','often','get','home','late.','I','want','to','learn','how','to','making','noodles.','Then','I','can','cooks','dinner','for','him.'],err={3:['gets','my dad 是第三人称单数，描述平时的情况用 gets。'],12:['make','how to 后面接动词原形 make。'],17:['cook','情态动词 can 后面接动词原形 cook。']},n=Object.keys(err).filter(i=>s[i]).length;
  return stack(line(lead('点出三处动词错误，把它们改过来。'),`<b class="counter">${n} / 3</b>`,btn('重新找错','redo','soft')),`<div class="proof">${a.map((v,i)=>btn(s[i]?err[i][0]:v,'fix:'+i,s[i]?'repaired':'')+(v.endsWith('.')?'<br>':' ')).join('')}</div>`,note(s.last==null?'从第一句开始，先找主语，再看动词。':(err[s.last]?.[1]||'这个词可以保留。找找主语后面的动词。')+(n===3?'　三处都改对了，连起来读一遍！':''),n===3?'right':''))}
- case 19:return split(stack(label('回看自己的主体段'),write('body','可以在纸上检查，也可以把句子写在这里。','mid'),timer(60)),stack(...clues.map((v,i)=>btn(`<b>${s[i]?icon('yes'):i+1}</b><span>${v}</span>`,'flip:'+i,'check '+(s[i]?'right':''))),note([0,1,2].every(i=>s[i])?'检查完成。读给自己听，看看还想改哪一处。':'查过一项，再勾一项。')),'equal');
+ case 19:return live19(s);
  case 20:return split(stack(lead('种什么？想学哪一步？对你有什么用？'),write('garden','不用照搬上一段，试着写出自己的理由。','mid'),line(timer(120),btn(s.help?'收起词库':'提示词','flip:help','soft')),s.help?note('grow tomatoes　种番茄　 ·　 water the plants　浇水'):'') ,photo(2,'Vegetable planting'));
  case 21:return stack(lead('比较内容是否完整，表达可以和示例不同。'),compare(draft.garden||'请读出你刚才在纸上写的两三句话。',s.show?garden:'先指出自己写的动作和理由，再打开参考段。','我的种植计划','参考段落'),line(btn(s.show?'隐藏参考段':'打开参考段','flip:show','primary'),btn('回去再改一处','go:20','soft')),note(s.show?'作者为什么想知道什么时候浇水？他之前遇到过什么问题？':'哪一个词说清了你想学的动作？在纸上把它圈出来。'));
  case 23:return split(stack(lead('每天只选一个自己真正用得上的动作。'),promptRows([['第 1 分钟 · 回想','给爸爸做饭 → cook for my dad'],['第 2 分钟 · 换词','给妹妹做饭 → cook for my sister'],['第 3 分钟 · 成句','I can cook for my sister after school.']],'daily'),timer(60)),photo(3,'每天练一句'));
@@ -355,6 +432,88 @@ function build(p){
  case 27:return split(stack(...questions.map(([a],i)=>btn(`<strong>0${i+1}</strong>${a}${icon('arrow')}`,'pick:'+i,'qa '+(k===i?'picked':'')))),stack(label('评论区答疑 · 备选问题 '+(k+1)),lead(questions[k][1]),eng(questions[k][2],'smallEn'),note(questions[k][3]),timer(300)),'equal');
  case 28:return split(stack(label('储备　·　架构　·　校准'),`<h2 class="endTitle">把“好”字遮住，<br>还能看出<mark>好在哪</mark>吗？</h2>`,lead('明天试着改一句 “Reading is good.”<br>写下你读了什么，哪件事因此有了变化。'),line(btn('课后学习单 '+icon('book'),'sheet','primary'),btn('回到封面','go:1','soft'))),mode!=='none'&&media.contact?`<div class="contact">${qrBtn()}<h3>有问题，找李老师</h3><p>家长可扫码交流英语写作问题</p></div>`:photo(4,'谢谢同学们和家长们！'),'endGrid');
  }
+}
+
+
+const rescueSteps=['划要点','补细节','圈动词'];
+const food19=[['sandwich','I could make her a sandwich.'],['egg','I could boil an egg for her.'],['milk','I could pour her a glass of milk.']];
+function tab19(s){
+ return `<div class="r19tabs" aria-label="练习方式">${['直播挑战','自主练习'].map((v,i)=>btn(v,'aid:mode'+i,i===Number(!!s.self)?'on':'')).join('')}</div>`
+}
+function live19(s){
+ if(s.self)return `<div class="practice19">${tab19(s)}${split(stack(label('回看自己的主体段'),write('body','这里保留你在第 14 页写的主体段。也可以在纸上改。','mid'),timer(60)),stack(...clues.map((v,i)=>btn(`<b>${s[i]?icon('yes'):i+1}</b><span>${v}</span>`,'flip:'+i,'check '+(s[i]?'right':''))),note([0,1,2].every(i=>s[i])?'检查完成。大声读一遍，听听哪里还可以改。':'划要点、补细节、圈动词。查一项，勾一项。')),'equal')}</div>`;
+ if(s.recap)return `<div class="r19end"><div class="r19stars">${icon('star',48)} ${icon('star',66)} ${icon('star',48)}</div><div class="r19words">${rescueSteps.map((v,i)=>`<b>${v}</b>`).join('')}</div><p>把刚才改好的秘诀，带到下一道题。</p>${line(btn(icon('back')+' 回看修改','aid:back','soft'),btn('换题试一试 '+icon('arrow'),'go:20','primary'))}</div>`;
+ const n=s.step||0;
+ const lines=[
+   `I want to learn to <span class="${n>=1?'r19mark':''}">make breakfast</span>.`,
+   `My sister often ${n>=3?'<span class="r19fix"><del>go</del> <ins class="r19circle">goes</ins></span>':'go'} to school <span class="${n>=1?'r19mark':''}">hungry</span>.`,
+   n>=2?'<span class="r19fix"><del>It is useful.</del><ins class="r19new">'+food19[s.food||0][1]+'</ins></span>':'It is useful.'
+ ];
+ const tasks=['想学什么？为什么想学？','第 3 句换成一个具体行动。','第 2 句的动词用对了吗？'];
+ return `<div class="r19wrap">${tab19(s)}<div class="r19grid">
+ <div class="notebook19"><div class="r19caption"><b>${icon('book',31)} ${n===3?'修改对照':'待改草稿'}</b><span>妹妹的早餐</span></div>
+ ${lines.map((v,i)=>`<div class="r19row"><b>${i+1}</b><div lang="en">${v}</div></div>`).join('')}</div>
+ <div class="r19right"><div class="r19timer">
+ <div class="ring19" role="timer" aria-label="挑战剩余时间"><svg viewBox="0 0 110 110" aria-hidden="true"><circle cx="55" cy="55" r="49"/><circle class="arc19" cx="55" cy="55" r="49" pathLength="60" stroke-dasharray="60" stroke-dashoffset="0"/></svg><b>01:00</b></div>
+ <div class="r19buttons">${btn(icon('play',25)+' 开始挑战','aid:play','primary main19')}${btn('直接讲评','aid:skip','skip19')}</div>${tool('restart','aid:reset','重置本次挑战','r19reset')}
+ </div><div class="r19steps">${tasks.map((v,i)=>`<button type="button" class="r19task ${i<n?'done':''}" data-do="aid:${i}" disabled><span class="r19badge">${i<n?icon('star',32):pad(i+1)}</span><b>${rescueSteps[i]}</b><span>${v}</span></button>`).join('')}</div></div></div>
+ <div class="r19strip" aria-live="polite"><b></b><span></span></div></div>`
+}
+function stop19(){
+ const s=st[19]; if(s?.beg){s.left=Math.max(0,s.left-(Date.now()-s.beg)/1000);s.beg=0}
+}
+function update19(){
+ if(pg!==19)return;
+ const s=S();if(s.self||s.recap)return;
+ let left=Math.max(0,Math.ceil((s.left??60)-(s.beg?(Date.now()-s.beg)/1000:0)));
+ if(!left){s.left=0;s.beg=0}
+ const n=s.step||0,prog=$('.r19timer');if(!prog)return;
+ const flag=[left,!!s.beg,n].join('-');if(prog.dataset.stamp===flag)return;prog.dataset.stamp=flag;
+ const ring=$('.ring19'),m=$('.main19'),skip=$('.skip19'),phase=left>40?0:left>20?1:2;
+ ring.classList.toggle('warning',left>0&&left<=10);ring.classList.toggle('complete',left===0);
+ $('.ring19 b').textContent=mm(left);$('.arc19').setAttribute('stroke-dashoffset',String(60-left));
+ const kind=left?(s.beg?'pause':s.left!=null&&s.left<60?'resume':'play'):n===3?'recap':'review';
+ if(m.dataset.mode!==kind){
+  m.dataset.mode=kind;m.disabled=kind==='review';
+  m.innerHTML=({play:icon('play',24)+' 开始挑战',pause:icon('pause',24)+' 暂停',resume:icon('play',24)+' 继续挑战',review:'依次点下方三项',recap:icon('star',25)+' 亮口诀'})[kind];
+  skip.hidden=!left;
+ }
+ $$('.r19task').forEach((el,i)=>{el.disabled=!!left||n!==i;el.classList.toggle('focus19',n===i&&!left);el.classList.toggle('live19',left>0&&!!s.beg&&i===phase)});
+ const before=[['直播间','纸上改第 3 句。评论区可发 sandwich、egg、milk，或写自己的答案。'],['第 1 步','在前两句里，划出想学的本领和理由。'],['第 2 步','第 3 句别用 useful。你会为妹妹做什么？'],['第 3 步','圈出第 2 句的动词。想分享的同学，请发早餐单词或新句。']];
+ const after=[['看留言','你给妹妹准备了什么？读一条新句，或选一个单词来组句。'],['划要点','想学做早餐，因为妹妹常常饿着肚子上学。'],['补细节','把“有用”换成一个具体行动。'],['圈动词','My sister 是一个人。说平时的事，go 要改成 goes。']];
+ if(n===2){
+  const strip=$('.r19strip');
+  if(!strip.dataset.last){
+   strip.dataset.last='food';
+   strip.innerHTML='<b>接留言</b><div class="r19foods">'+food19.map(([a],i)=>btn(a,'aid:food'+i,(s.food||0)===i?'picked':'')).join('')+'</div><span>点食物换例句，也可以口头改写。</span>'
+  }
+  return
+ }
+ const hint=left?before[s.beg?phase+1:0]:after[n],strip=$('.r19strip');
+ if(strip.dataset.last!==hint[0]){strip.dataset.last=hint[0];strip.firstElementChild.textContent=hint[0];strip.lastElementChild.textContent=hint[1]}
+}
+function command19(v){
+ if(pg!==19)return;
+ const s=S();
+ if(v==='mode0'||v==='mode1'){if(!!s.self===(v==='mode1'))return;stop19();pauseTimer();setInk(false);s.self=v==='mode1';pageBody();repaint();return}
+ if(/^food[012]$/.test(v)&&s.step===2){
+  s.food=Number(v.slice(-1));
+  $('.r19new').textContent=food19[s.food][1];
+  $$('.r19foods button').forEach((b,i)=>b.classList.toggle('picked',i===s.food));
+  fit();return
+ }
+ if(v==='play'){
+  if(s.step===3){s.recap=true;setInk(false);pageBody();repaint();if(port)window.scrollTo(0,0);return}
+  if(s.beg)stop19();else if((s.left??60)>0){s.left??=60;s.beg=Date.now()}
+  update19();return
+ }
+ if(v==='skip'){s.beg=0;s.left=0;update19();return}
+ if(v==='reset'){s.beg=0;s.left=60;s.recap=false;s.step=0;s.food=0;doodles[19]=(doodles[19]||[]).filter(d=>d.self);repaint()}
+ else if(v==='back')s.recap=false;
+ else if(s.left===0&&Number(v)===(s.step||0)&&+v<3)s.step=Number(v)+1;
+ else return;
+ const y=window.scrollY;pageBody();repaint();
+ if(port){if(s.recap||v==='back')window.scrollTo(0,0);else if(v==='1'||v==='2'){window.scrollTo(0,Math.max(0,$('.notebook19').getBoundingClientRect().top+y-10))}else window.scrollTo(0,y)}
 }
 
 
@@ -392,7 +551,7 @@ function fit(){
 function pageBody(newPage=false){
  let was=document.activeElement,code=was?.dataset?.do;
  slide.className='pg'+pg;
- if(pg!==1&&pg!==28)slide.innerHTML=`<div class="titlebar"><div class="subhead"><i></i>${part(pg)}<span></span>${pg>=22?pg===27?'课堂互动':'复习建议':pg===14||pg===3||pg===20?'限时写作':([2,6,8,11,12,18].includes(pg)?'课堂挑战':'英语写作三步法')}</div><h1>${pages[pg-1][1]}</h1></div><div class="area">${build(pg)}</div>`;
+ if(pg!==1&&pg!==28)slide.innerHTML=`<div class="titlebar"><div class="subhead"><i></i>${part(pg)}<span></span>${pg>=22?pg===27?'课堂互动':'复习建议':pg===14||pg===3||pg===20?'限时写作':([2,6,8,11,12,18,19].includes(pg)?'课堂挑战':'英语写作三步法')}</div><h1>${pages[pg-1][1]}</h1></div><div class="area">${build(pg)}</div>`;
  else slide.innerHTML=build(pg);
  if(newPage){slide.setAttribute('aria-label',`第${pg}页 ${pages[pg-1][1]}`);slide.focus({preventScroll:true});window.scrollTo(0,0);slide.animate([{opacity:.1,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:motion()?270:0,easing:'ease-out'})}
  else if(code)slide.querySelector(`[data-do="${code}"]`)?.focus({preventScroll:true});
@@ -406,6 +565,7 @@ function go(n){
 }
 const displayTimes=[10,31,47];
 function tick(){
+ if(pg===19)update19();
  let v=rtime(),live=clock.from!==null;
  if(v>=3600){clock.sum=3600;clock.from=null;v=3600;live=false}
  let c=$('.clock');if(c){let a=(live?'1':'0')+v;if(c.dataset.value!==a){c.dataset.value=a;c.classList.toggle('running',live);c.innerHTML=`${icon(live?'pause':'play',19)} ${mm(v)}`}}
@@ -420,7 +580,7 @@ function tick(){
   let k=displayTimes.find(n=>v>=n*60&&v<n*60+480&&!already.has(n));if(k){already.add(k);showPop()}
  }
 }
-function pauseTimer(){const t=short[pg];if(t&&t.from!==null){t.left=Math.max(0,t.left-(Date.now()-t.from)/1000);t.from=null}}
+function pauseTimer(){if(pg===19)stop19();const t=short[pg];if(t&&t.from!==null){t.left=Math.max(0,t.left-(Date.now()-t.from)/1000);t.from=null}}
 function timerAction(reset){
  let sec=Number($('.timer')?.dataset.seconds);if(!sec)return;
  let t=short[pg]||(short[pg]={from:null,left:sec});
@@ -481,14 +641,14 @@ let color='#dd3837',eraser=false,stroke=null,pointer=null;
 function dot(a,b,s){ctx.globalCompositeOperation=s.erase?'destination-out':'source-over';ctx.lineCap=ctx.lineJoin='round';ctx.lineWidth=s.erase?44:5;ctx.strokeStyle=s.color;ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0]+.01,b[1]+.01);ctx.stroke()}
 function repaint(){
  ctx.clearRect(0,0,canvas.width,canvas.height);
- for(let s of doodles[pg]||[])if(s.port===port)for(let i=0;i<s.pts.length;i++)dot(s.pts[Math.max(0,i-1)],s.pts[i],s)
+ for(let s of doodles[pg]||[])if(s.port===port&&(pg!==19||(!S().recap&&!!s.self===!!S().self)))for(let i=0;i<s.pts.length;i++)dot(s.pts[Math.max(0,i-1)],s.pts[i],s)
 }
 function toolbar(){
  pal.innerHTML=`${['#dd3837','#1957de','#047654'].map(c=>btn(`<i style="background:${c}"></i>`,'color:'+c,(!eraser&&color===c?'chosen ':'')+'tool',c==='#dd3837'?'红笔':c==='#1957de'?'蓝笔':'绿笔')).join('')}${tool('erase','eraser','橡皮',eraser?'chosen':'')}${tool('undo','undo','撤销')}${btn('清屏','clear','soft')}${btn('收笔','ink','primary')}`
 }
 function setInk(v){inkOn=v;stroke=pointer=null;canvas.classList.toggle('writing',v);pal.hidden=!v;if(v){hidePop();toolbar()}$('.headtools [data-do="ink"]')?.classList.toggle('active',v)}
 function pos(e){let r=canvas.getBoundingClientRect();return [(e.clientX-r.left)*canvas.width/r.width,(e.clientY-r.top)*canvas.height/r.height]}
-canvas.addEventListener('pointerdown',e=>{if(!inkOn||pointer!==null)return;e.preventDefault();pointer=e.pointerId;canvas.setPointerCapture(pointer);let a=pos(e);stroke={pts:[a],erase:eraser,color,port};(doodles[pg]??=[]).push(stroke);dot(a,a,stroke)});
+canvas.addEventListener('pointerdown',e=>{if(!inkOn||pointer!==null)return;e.preventDefault();pointer=e.pointerId;canvas.setPointerCapture(pointer);let a=pos(e);stroke={pts:[a],erase:eraser,color,port,self:pg===19&&!!S().self};(doodles[pg]??=[]).push(stroke);dot(a,a,stroke)});
 canvas.addEventListener('pointermove',e=>{if(!stroke||pointer!==e.pointerId)return;let pts=e.getCoalescedEvents?.()||[];for(let v of pts.length?pts:[e]){let b=pos(v);dot(stroke.pts[stroke.pts.length-1],b,stroke);stroke.pts.push(b)}});
 for(let n of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(n,e=>{if(e.pointerId===pointer)pointer=stroke=null});
 function act(c){
@@ -502,8 +662,9 @@ function act(c){
  case 'sure':clock={sum:0,from:null};already.clear();closeDialog();if(v==='restart'){st={};doodles={};short={};draft={start:'',source:first,body:'',edit:'',garden:'',board:''};go(1)}else tick();return;
  case 'full':try{let fn=document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();fn?.catch(()=>feedback('请用浏览器菜单进入全屏'))}catch{feedback('请用浏览器菜单进入全屏')}return;
  case 'ink':setInk(!inkOn);return;case 'color':color=v;eraser=false;toolbar();return;case 'eraser':eraser=!eraser;toolbar();return;
- case 'undo':{let d=doodles[pg]||[];for(let j=d.length-1;j>=0;j--)if(d[j].port===port){d.splice(j,1);break}repaint();return}
+ case 'undo':{let d=doodles[pg]||[];for(let j=d.length-1;j>=0;j--)if(d[j].port===port&&(pg!==19||!!d[j].self===!!S().self)){d.splice(j,1);break}repaint();return}
  case 'clear':doodles[pg]=[];repaint();return;
+ case 'aid':return command19(v);
  case 'timer':case 'treset':timerAction(a==='treset');return;
  case 'print':el('print').innerHTML=sheet();window.print();return;
  case 'mode':mode=v;hidePop();if(pg===28)pageBody();showDialog('assist');return;
@@ -554,6 +715,6 @@ slide.addEventListener('touchend',e=>{
 slide.addEventListener('touchcancel',()=>touch=null,{passive:true});
 window.addEventListener('resize',fit);window.addEventListener('beforeprint',()=>el('print').innerHTML=sheet());
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hidePop()});
-setupVisual();go(1);document.fonts.ready.then(fit);setInterval(tick,250);
+setupVisual();go(location.hash==='#p19'?19:1);document.fonts.ready.then(fit);setInterval(tick,250);
 
 </script></body></html>
