@@ -153,8 +153,8 @@ textarea{width:100%;background:repeating-linear-gradient(transparent 0,transpare
 .port .headtools .clock{height:60px}
 .port .headtools .clock + .navbtn{margin-left:3px}
 .port #pop{right:26px;bottom:137px;gap:3px;z-index:12;padding:8px 10px 11px;border-radius:18px}
-.port #pop .qrButton{width:228px}
-.port #pop .tool{width:58px;height:58px;top:-20px;right:-15px}
+
+.port #pop .tool{width:58px;height:58px;top:-18px;right:-12px}
 .port #pop b{font-size:24px}.port #pop>span{font-size:20px}
 .port .qrbox img,.qrbox img{image-rendering:auto}
 @media (prefers-reduced-motion:no-preference){
@@ -178,8 +178,11 @@ html:not(.port) .pg20 .note{font-size:23px;padding:12px 14px}
 .port .modalBody{padding:20px 25px 28px}
 .port .guide .line,.port .modalBody>.line{gap:14px;flex-wrap:wrap}
 html:not(.port) .pg14 .scenery.small{max-width:420px}
+.port #pop .qrButton{width:300px}
+#pop .tapQR{display:none}.port #pop .tapQR{display:inline}.port #pop .deskQR{display:none}
 
 .qrbox img{left:0;top:0;width:100%;max-width:100%}
+.port #pop .qrButton{width:280px}.port #pop .qrbox img{image-rendering:pixelated}
 a.soft{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink);border-radius:16px}
 </style></head>
 <body><div id="frame"><div id="stage">
@@ -425,7 +428,7 @@ function timerAction(reset){
 function qrBtn(){return btn(`<span class="qrbox"><img alt="李老师微信二维码" src="${media.contact}"></span>`,'zoomqr','qrButton','放大二维码')}
 function showPop(){
  if(!media.contact||mode==='none')return;
- clearTimeout(autoHide);pop.innerHTML=`${tool('x','hide','关闭提示')}${qrBtn()}<b>有问题，找李老师</b><span>家长微信交流</span>`;pop.hidden=false;pop.classList.remove('leaving');
+ clearTimeout(autoHide);pop.innerHTML=`${tool('x','hide','关闭提示')}${qrBtn()}<b>有问题，找李老师</b><span class="deskQR">家长微信交流</span><span class="tapQR">家长微信 · 点码放大</span>`;pop.hidden=false;pop.classList.remove('leaving');
  autoHide=setTimeout(()=>{pop.classList.add('leaving');autoHide=setTimeout(hidePop,450)},14500)
 }
 function hidePop(){clearTimeout(autoHide);pop.hidden=true;pop.innerHTML=''}
